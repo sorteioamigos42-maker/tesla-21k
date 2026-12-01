@@ -46,5 +46,13 @@
     "preco": "17 000 €",
     "km": "65 000 km",
     "ano": "2022"
+  },
+  "PP_mYQL4": {
+    "site": "PiscaPisca",
+    "titulo": "Tesla Model 3 (PiscaPisca)",
+    "link": "https://www.piscapisca.pt/carros/usados/tesla-model-3-performance-eletrico/mYQL4",
+    "preco": "16 700 €",
+    "km": "33 500 km",
+    "ano": "2022"
   }
 }
