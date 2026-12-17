@@ -134,5 +134,13 @@
     "preco": "23 900 €",
     "km": "60 000 km",
     "ano": "2022"
+  },
+  "PP_1r000": {
+    "site": "PiscaPisca",
+    "titulo": "Tesla Model 3 (PiscaPisca)",
+    "link": "https://www.piscapisca.pt/carros/usados/tesla-model-3-long-range-awd-eletrico/1r000",
+    "preco": "16 800 €",
+    "km": "63 495 km",
+    "ano": "2022"
   }
 }
